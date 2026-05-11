@@ -22,7 +22,7 @@ public class Usuario {
     private Integer numrunUsu;
 
     @Column(nullable = false,length = 1)
-    private String dvrunUmp;
+    private String dvrunUsu;
 
     @Column(nullable = false,length = 30)
     private String pnombreUsu;

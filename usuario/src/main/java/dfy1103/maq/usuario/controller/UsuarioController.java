@@ -21,7 +21,7 @@ public class UsuarioController {
         return ResponseEntity.ok(usuarioService.obtenerTodos());
     }
 
-    @GetMapping("/id/{id}")
+    @GetMapping("/{id}")
     public ResponseEntity<UsuarioResponseDTO> buscarPorId(@PathVariable Long id){
         return usuarioService.buscarPorId(id).map(ResponseEntity::ok).orElse(ResponseEntity.notFound().build());
     }
@@ -39,7 +39,7 @@ public class UsuarioController {
     }
 
     @DeleteMapping("/{id}")
-    public ResponseEntity<Void> eliminar(@Valid @RequestBody Long id){
+    public ResponseEntity<Void> eliminar(@PathVariable Long id){
         if (usuarioService.buscarPorId(id).isEmpty()){
             return ResponseEntity.notFound().build();
         } else {

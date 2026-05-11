@@ -14,12 +14,14 @@ import java.time.LocalDate;
 @AllArgsConstructor
 @NoArgsConstructor
 public class UsuarioRequestDTO {
+
+
     @Positive(message = "El numero de rut no puede ser 0 o negativo.")
     @NotNull(message = "El numero de rut no puede estar vacio.")
     private Integer numrunUsu;
 
     @NotBlank(message = "El Digito Verificador no puede estar vacio.")
-    private String dvrunUmp;
+    private String dvrunUsu;
 
     @NotBlank(message = "El primer nombre no puede estar vacio.")
     private String pnombreUsu;

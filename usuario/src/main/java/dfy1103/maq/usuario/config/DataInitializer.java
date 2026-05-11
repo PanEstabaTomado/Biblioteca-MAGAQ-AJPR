@@ -35,7 +35,7 @@ public class DataInitializer implements CommandLineRunner {
         // ── LIBROS ───────────────────────────────────
         // Asociamos cada libro a la categoría creada arriba.
         // El campo 'id' va null porque MySQL lo genera (AUTO_INCREMENT).
-        usuarioRepository.save(new Usuario(null, 12345678, "K", "Jose","Jesus","Pizarro","Navarro", LocalDate.parse("22-03-2026")));
+        usuarioRepository.save(new Usuario(null, 12345678, "K", "Jose","Jesus","Pizarro","Navarro", LocalDate.of(1986,7,13)));
         log.info(">>> DataInitializer: {} libros insertados correctamente.",
                 usuarioRepository.count());
     }

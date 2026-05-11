@@ -11,11 +11,11 @@ import java.util.List;
 @Repository
 public interface UsuarioRepository extends JpaRepository<Usuario, Long> {
 
-    @Query("SELECT l FROM Libro WHERE l.appaterno = :apellido_pat")
-    List<Usuario> findByAppaterno(@Param("apellido_pat") String apellido_pat);
+    @Query("SELECT u FROM Usuario u WHERE u.appaternoUsu = :apellidoPat")
+    List<Usuario> findByApellidoPaterno(@Param("apellidoPat") String apellidoPat);
 
-    @Query("SELECT l FROM Libro WHERE l.apmaterno = :apellido_mat")
-    List<Usuario> findByApellidoMaterno(@Param("apellido_mat") String apellido_mat);
+    @Query("SELECT u FROM Usuario u WHERE u.apmaternoUsu = :apellidoMat")
+    List<Usuario> findByApellidoMaterno(@Param("apellidoMat") String apellidoMat);
 
 
 }

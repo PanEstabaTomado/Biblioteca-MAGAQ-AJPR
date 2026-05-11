@@ -22,7 +22,7 @@ public class UsuarioService {
         return new UsuarioResponseDTO(
                 usuario.getId(),
                 usuario.getNumrunUsu(),
-                usuario.getDvrunUmp(),
+                usuario.getDvrunUsu(),
                 usuario.getPnombreUsu(),
                 usuario.getSnombreUsu(),
                 usuario.getAppaternoUsu(),
@@ -46,7 +46,7 @@ public class UsuarioService {
          Usuario usuario = new Usuario(
                  null,
                  doto.getNumrunUsu(),
-                 doto.getDvrunUmp(),
+                 doto.getDvrunUsu(),
                  doto.getPnombreUsu(),
                  doto.getSnombreUsu(),
                  doto.getAppaternoUsu(),
@@ -60,7 +60,7 @@ public class UsuarioService {
         return usuarioRepository.findById(id).map(existente ->
         {
             existente.setNumrunUsu(doto.getNumrunUsu());
-            existente.setDvrunUmp(doto.getDvrunUmp());
+            existente.setDvrunUsu(doto.getDvrunUsu());
             existente.setPnombreUsu(doto.getPnombreUsu());
             existente.setSnombreUsu(doto.getSnombreUsu());
             existente.setAppaternoUsu(doto.getAppaternoUsu());

@@ -15,7 +15,7 @@ public class UsuarioResponseDTO {
 
     private Integer numrunUsu;
 
-    private String dvrunUmp;
+    private String dvrunUsu;
 
     private String pnombreUsu;
 
